@@ -1,0 +1,22 @@
+{
+    "admin": {
+        "password": "admin123",
+        "role": "Admin"
+    },
+    "manager": {
+        "password": "manager",
+        "role": "Manager"
+    },
+    "employee": {
+        "password": "5b2f8e27e2e5b4081c03ce70b288c87bd1263140cbd1bd9ae078123509b7caff",
+        "role": "Employee"
+    },
+    "vik": {
+        "password": "vik",
+        "role": "manager"
+    },
+    "sam": {
+        "password": "sam",
+        "role": "employee"
+    }
+}

@@ -1,0 +1,35 @@
+2025-08-08 00:37:59.530656 - admin - Login successful
+2025-08-08 00:55:12.552522 - admin - Login successful
+2025-08-08 00:57:48.514572 - vik - Login failed
+2025-08-08 00:57:56.458443 - admin - Login failed
+2025-08-08 00:58:04.179596 - admin - Login successful
+[2025-08-08 01:20:18] admin: Logged in
+[2025-08-08 01:20:29] admin: Added user vik
+[2025-08-08 01:20:33] admin: Viewed all users
+[2025-08-08 01:21:15] admin: Logged out
+[2025-08-08 01:23:44] admin: Logged in
+[2025-08-08 01:23:54] admin: Assigned role 'manager' to vik
+[2025-08-08 01:24:00] admin: Viewed all users
+[2025-08-08 01:27:06] admin: Logged out
+[2025-08-08 01:27:12] admin: Logged in
+[2025-08-08 01:27:14] admin: Viewed all users
+[2025-08-08 01:27:33] admin: Logged out
+[2025-08-08 01:27:41] vik: Logged in
+[2025-08-08 01:28:37] manager: Logged in
+[2025-08-08 01:28:47] admin: Viewed all users
+[2025-08-08 01:30:36] vik: Logged in
+[2025-08-08 01:32:31] vik: Logged in
+[2025-08-08 12:37:20] vik: Logged in
+[2025-08-08 12:37:23] admin: Viewed all users
+[2025-08-08 12:38:45] admin: Logged in
+[2025-08-08 12:38:56] admin: Added user sam
+[2025-08-08 12:39:14] admin: Assigned role 'employee' to sam
+[2025-08-08 12:39:16] admin: Viewed all users
+[2025-08-08 12:39:20] admin: Logged out
+[2025-08-08 12:39:28] sam: Logged in
+[2025-08-08 12:39:29] sam: Viewed profile
+[2025-08-08 12:47:09] vik: Logged in
+[2025-08-08 12:48:29] vik: Logged in
+[2025-08-08 12:48:31] vik: Viewed all users
+[2025-08-08 13:00:30] vik: Logged in
+[2025-08-08 13:00:33] vik: Logged out
